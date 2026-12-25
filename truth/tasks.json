@@ -1,0 +1,304 @@
+{
+ "version": "0.8.6",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "tasks": {
+  "T1a_brain_pbta": {
+   "kind": "classification",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 1585,
+   "classes": [
+    "Adamantinomatous Craniopharyngioma",
+    "Atypical Teratoid Rhabdoid Tumor",
+    "Choroid plexus tumor",
+    "Diffuse hemispheric glioma",
+    "Diffuse midline glioma",
+    "Dysembryoplastic neuroepithelial tumor",
+    "Ependymoma",
+    "Ganglioglioma",
+    "Glial-neuronal tumor NOS",
+    "High-grade glioma",
+    "Low-grade glioma",
+    "Medulloblastoma",
+    "Meningioma",
+    "Pilocytic astrocytoma",
+    "Schwannoma"
+   ]
+  },
+  "T1b_extracranial": {
+   "kind": "classification",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 2469,
+   "classes": [
+    "Acute Lymphoblastic Leukemia",
+    "Acute Myeloid Leukemia",
+    "Ganglioneuroblastoma",
+    "Neuroblastoma",
+    "Osteosarcoma",
+    "Rhabdoid tumor of the kidney",
+    "Wilms tumor"
+   ]
+  },
+  "T1c_pan_paediatric": {
+   "kind": "classification",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 4065,
+   "classes": [
+    "Acute Lymphoblastic Leukemia",
+    "Acute Myeloid Leukemia",
+    "Adamantinomatous Craniopharyngioma",
+    "Atypical Teratoid Rhabdoid Tumor",
+    "Choroid plexus tumor",
+    "Diffuse hemispheric glioma",
+    "Diffuse midline glioma",
+    "Dysembryoplastic neuroepithelial tumor",
+    "Ependymoma",
+    "Ganglioglioma",
+    "Ganglioneuroblastoma",
+    "Glial-neuronal tumor NOS",
+    "High-grade glioma",
+    "Low-grade glioma",
+    "Medulloblastoma",
+    "Meningioma",
+    "Neuroblastoma",
+    "Osteosarcoma",
+    "Pilocytic astrocytoma",
+    "Rhabdoid tumor of the kidney",
+    "Schwannoma",
+    "Wilms tumor"
+   ]
+  },
+  "T2_medulloblastoma": {
+   "kind": "classification",
+   "admissible": [
+    "cnv",
+    "snv"
+   ],
+   "n": 237,
+   "classes": [
+    "MB, Group3",
+    "MB, Group4",
+    "MB, SHH",
+    "MB, WNT"
+   ]
+  },
+  "T2_ependymoma": {
+   "kind": "classification",
+   "admissible": [],
+   "n": 100,
+   "classes": [
+    "EPN, PF A",
+    "EPN, ST ZFTA"
+   ]
+  },
+  "T2_low-grade_glioma": {
+   "kind": "classification",
+   "admissible": [],
+   "n": 287,
+   "classes": [
+    "LGG, BRAF V600E",
+    "LGG, KIAA1549-BRAF",
+    "LGG, other MAPK",
+    "LGG, wildtype"
+   ]
+  },
+  "T2_neuroblastoma": {
+   "kind": "classification",
+   "admissible": [
+    "rna",
+    "snv",
+    "fusion"
+   ],
+   "n": 294,
+   "classes": [
+    "NBL, MYCN amplified",
+    "NBL, MYCN non-amplified"
+   ]
+  },
+  "T2_diffuse_midline_glioma": {
+   "kind": "classification",
+   "admissible": [
+    "methyl"
+   ],
+   "n": 158,
+   "classes": [
+    "DMG, H3 K28",
+    "DMG, H3 K28, TP53"
+   ]
+  },
+  "T2_high-grade_glioma": {
+   "kind": "classification",
+   "admissible": [
+    "methyl"
+   ],
+   "n": 109,
+   "classes": [
+    "HGG, H3 wildtype",
+    "HGG, H3 wildtype, TP53"
+   ]
+  },
+  "T2m_methylation_class": {
+   "kind": "classification",
+   "admissible": [
+    "rna",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 366,
+   "classes": [
+    "ATRT_SHH",
+    "DMG_K27",
+    "DNET",
+    "EPN_PFA_2A",
+    "EPN_ST_ZFTA_RELA_A",
+    "MB_G34_VII",
+    "MB_G34_VIII",
+    "MB_WNT",
+    "PA_INF",
+    "PA_MID"
+   ]
+  },
+  "T3_acute_lymphoblastic_leukemia": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 894,
+   "deaths": 154
+  },
+  "T3_acute_myeloid_leukemia": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 199,
+   "deaths": 98
+  },
+  "T3_atypical_teratoid_rhabdoid_tumor": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 68,
+   "deaths": 39
+  },
+  "T3_diffuse_midline_glioma": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 123,
+   "deaths": 115
+  },
+  "T3_high-grade_glioma": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 94,
+   "deaths": 59
+  },
+  "T3_medulloblastoma": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 213,
+   "deaths": 59
+  },
+  "T3_neuroblastoma": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 948,
+   "deaths": 277
+  },
+  "T3_rhabdoid_tumor_of_the_kidney": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 56,
+   "deaths": 30
+  },
+  "T3_wilms_tumor": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 127,
+   "deaths": 52
+  },
+  "T3_pooled_rare": {
+   "kind": "survival",
+   "admissible": [
+    "rna",
+    "methyl",
+    "cnv",
+    "snv",
+    "fusion"
+   ],
+   "n": 1050,
+   "deaths": 130
+  }
+ }
+}

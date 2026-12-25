@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>PedOmicsBench leaderboard</title>
+<meta name="description" content="Scores for paediatric cancer multi-omics models, shown next to what batch variables alone achieve on the same patients.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>PedOmicsBench leaderboard</h1>
+  <p class="lead">Multi-omics models for paediatric cancer, each shown next to what batch variables alone achieve on the same patients.</p>
+  <nav><a href="https://github.com/ahmad-tijjani-garba/PedOmicsBench-leaderboard/blob/main/RULES.md">Rules and how to submit</a>
+  <a href="https://doi.org/10.5281/zenodo.25529864">Data and code</a>
+  <a href="https://github.com/ahmad-tijjani-garba/PedOmicsBench-leaderboard/issues">Report a problem</a></nav>
+</header>
+<main>
+  <div class="controls">
+    <label>Task <select id="task"></select></label>
+    <label>Data used <select id="data"></select></label>
+  </div>
+  <p id="about"></p>
+  <div class="wrap"><table>
+    <thead><tr><th>Method</th><th>Data used</th><th class="n">Patients</th><th class="n" id="metric">Score</th><th class="n">Best batch reference</th><th class="n">Margin (95% interval)</th><th class="plot">Margin</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <p class="key"><span class="dot yes"></span> interval above zero <span class="dot no"></span> not clearly above zero</p>
+  <section>
+    <h2>Reading the table</h2>
+    <p>A high score matters only if it beats the batch reference: the best prediction from cohort, RNA library, DNA platform, methylation array or no information, on the same patients. The margin is the difference between the two.</p>
+    <p>Methods using different data types are scored on different patients, so compare their scores directly only when both columns match. Subtype models may not use the data types that set the labels.</p>
+    <p>All labels are public, so scores can be over-tuned. For submitted entries we compute the score from the predictions, but how the model was trained is the authors' statement unless the entry is marked verified.</p>
+  </section>
+</main>
+<noscript><p>This page needs JavaScript. The scores are also in data.json.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

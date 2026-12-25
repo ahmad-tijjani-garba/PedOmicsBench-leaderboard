@@ -1,0 +1,35 @@
+name: Score and publish
+on:
+  push: {branches: [main]}
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: {group: pages, cancel-in-progress: false}
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: python scripts/score.py all --out site/data.json
+      - uses: actions/upload-artifact@v7
+        with: {name: site, path: site}
+  deploy:
+    # GitHub Pages needs a public repository on a free account
+    if: ${{ !github.event.repository.private }}
+    needs: score
+    runs-on: ubuntu-latest
+    permissions: {pages: write, id-token: write}
+    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
+    steps:
+      - uses: actions/download-artifact@v8
+        with: {name: site, path: site}
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: site}
+      - id: d
+        uses: actions/deploy-pages@v5
