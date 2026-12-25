@@ -1,0 +1,12 @@
+{
+  "method": "My method",
+  "authors": "A. Author, B. Author (University)",
+  "description": "What the model is, how it was tuned and how many variants were tried.",
+  "code_url": "https://github.com/me/my-method",
+  "external_data": "None",
+  "benchmark_version": "0.8.6",
+  "rules_confirmed": true,
+  "tasks": {
+    "T2_medulloblastoma": {"data_types": ["cnv", "snv"], "complete_case": false}
+  }
+}
