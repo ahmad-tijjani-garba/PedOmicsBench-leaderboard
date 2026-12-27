@@ -43,6 +43,9 @@ By submitting, you agree that your predictions and entry are published under CC 
   not refitted, so the interval does not cover training variation. Intervals are not corrected for multiple comparisons.
 - **Comparing methods:** methods that use different data types are scored on different patients. Compare scores directly
   only when the data types and patient numbers match.
+- **Copy number:** gains and losses are counted against each tumour's estimated ploidy, not against two copies. In 336 of
+  1,130 exome-sequenced patients this calls more than 80% of genes lost. All scores here use these released calls. If you
+  recode copy number, say so in the description.
 
 ## Labels on entries
 

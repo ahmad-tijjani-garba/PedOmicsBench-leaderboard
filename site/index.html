@@ -31,6 +31,7 @@
     <p>A high score matters only if it beats the batch reference: the best prediction from cohort, RNA library, DNA platform, methylation array or no information, on the same patients. The margin is the difference between the two.</p>
     <p>Methods using different data types are scored on different patients, so compare their scores directly only when both columns match. Subtype models may not use the data types that set the labels.</p>
     <p>All labels are public, so scores can be over-tuned. For submitted entries we compute the score from the predictions, but how the model was trained is the authors' statement unless the entry is marked verified.</p>
+    <p id="copy-number"><strong>Copy number.</strong> The benchmark counts gains and losses against each tumour's estimated ploidy, not against two copies. In 336 of 1,130 exome-sequenced patients, and in none of 1,597 whole-genome patients, this calls more than 80% of genes lost. Scores that use copy number, alone or combined, carry this platform difference. Counting from two copies changed some of these scores but not the main conclusions of our paper.</p>
   </section>
 </main>
 <noscript><p>This page needs JavaScript. The scores are also in data.json.</p></noscript>
