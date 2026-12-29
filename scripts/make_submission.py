@@ -21,5 +21,5 @@ def write(reports, folder, *, method, authors, description, code_url, external_d
     pd.concat([r.predictions.assign(task=r.task) for r in reports])[["task", "patient", "seed", "prediction"]].to_csv(folder / "predictions.csv", index=False)
     (folder / "submission.json").write_text(json.dumps({
         "method": method, "authors": authors, "description": description, "code_url": code_url, "external_data": external_data,
-        "benchmark_version": "0.8.6", "rules_confirmed": rules_confirmed,
+        "benchmark_version": "0.8.7", "rules_confirmed": rules_confirmed,
         "tasks": {r.task: {"data_types": list(r.modalities), "complete_case": complete_case} for r in reports}}, indent=2), encoding="utf8")

@@ -1,5 +1,5 @@
 {
- "version": "0.8.6",
+ "version": "0.8.7",
  "seeds": [
   42,
   43,
@@ -130,7 +130,7 @@
     "snv",
     "fusion"
    ],
-   "n": 294,
+   "n": 422,
    "classes": [
     "NBL, MYCN amplified",
     "NBL, MYCN non-amplified"

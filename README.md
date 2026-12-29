@@ -1,6 +1,6 @@
 # PedOmicsBench leaderboard
 
-Scores for [PedOmicsBench](https://doi.org/10.5281/zenodo.25529864), a multi-omics benchmark for paediatric cancer. Every
+Scores for [PedOmicsBench](https://doi.org/10.5281/zenodo.25529863), a multi-omics benchmark for paediatric cancer. Every
 score is shown next to what batch variables alone achieve on the same patients.
 
 - **Leaderboard:** https://ahmad-tijjani-garba.github.io/PedOmicsBench-leaderboard/
@@ -10,7 +10,7 @@ score is shown next to what batch variables alone achieve on the same patients.
 |---|---|
 | `submissions/` | one folder per submitted method |
 | `baselines.json` | scores of the paper's models, made by `scripts/make_baselines.py` |
-| `truth/` | labels, folds, batch variables and data types held, from benchmark version 0.8.6 |
+| `truth/` | labels, folds, batch variables and data types held, from benchmark version 0.8.7 |
 | `scripts/score.py` | the checker and scorer |
 | `verified.json` | names of the submissions a maintainer has reproduced |
 | `site/` | the web page |

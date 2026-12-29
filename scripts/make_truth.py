@@ -17,4 +17,4 @@ for n in b.tasks():
     assert d.notna().all().all(), n
     meta[n] = {"kind": t.kind, "admissible": list(t.admissible), "n": len(d), **({"deaths": int(d.event.sum())} if s else {"classes": sorted(set(d.label))})}
     if t.admissible: d.to_csv(a.out / f"{n}.csv.gz", compression={"method": "gzip", "mtime": 0})
-(a.out / "tasks.json").write_text(json.dumps({"version": "0.8.6", "seeds": [42, 43, 44], "tasks": meta}, indent=1))
+(a.out / "tasks.json").write_text(json.dumps({"version": "0.8.7", "seeds": [42, 43, 44], "tasks": meta}, indent=1))

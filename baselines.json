@@ -2167,18 +2167,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.973488,
+  "score": 0.95582,
   "score_ci": [
-   0.938095,
-   1.0
+   0.919942,
+   0.985283
   ],
-  "n": 154,
+  "n": 282,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.410847,
+  "reference_score": 0.626076,
+  "margin": 0.329744,
   "margin_ci": [
-   0.322153,
-   0.502538
+   0.234249,
+   0.417679
   ]
  },
  {
@@ -2194,18 +2194,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.955097,
+  "score": 0.946503,
   "score_ci": [
-   0.919108,
-   0.98485
+   0.910497,
+   0.978948
   ],
-  "n": 154,
+  "n": 282,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.392456,
+  "reference_score": 0.626076,
+  "margin": 0.320427,
   "margin_ci": [
-   0.301622,
-   0.486135
+   0.227238,
+   0.408226
   ]
  },
  {
@@ -2221,18 +2221,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.949616,
+  "score": 0.905462,
   "score_ci": [
-   0.908499,
-   0.984153
+   0.853264,
+   0.952634
   ],
-  "n": 154,
+  "n": 282,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.386975,
+  "reference_score": 0.626076,
+  "margin": 0.279386,
   "margin_ci": [
-   0.300258,
-   0.482161
+   0.188219,
+   0.369429
   ]
  },
  {
@@ -2248,73 +2248,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.898983,
+  "score": 0.876011,
   "score_ci": [
-   0.841889,
-   0.951015
+   0.81528,
+   0.931081
   ],
-  "n": 154,
+  "n": 282,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.336342,
+  "reference_score": 0.626076,
+  "margin": 0.249935,
   "margin_ci": [
-   0.235203,
-   0.443257
-  ]
- },
- {
-  "id": "mogonet-rna+snv",
-  "task": "T2_neuroblastoma",
-  "method": "MOGONET (own implementation)",
-  "authors": "PedOmicsBench authors",
-  "description": "Baseline from the paper.",
-  "code_url": "",
-  "external_data": "None",
-  "data_types": [
-   "rna",
-   "snv"
-  ],
-  "complete_case": true,
-  "source": "baseline",
-  "score": 0.809369,
-  "score_ci": [
-   0.764235,
-   0.85258
-  ],
-  "n": 154,
-  "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.246728,
-  "margin_ci": [
-   0.143726,
-   0.35133
-  ]
- },
- {
-  "id": "logreg-fusion",
-  "task": "T2_neuroblastoma",
-  "method": "Logistic regression",
-  "authors": "PedOmicsBench authors",
-  "description": "Baseline from the paper.",
-  "code_url": "",
-  "external_data": "None",
-  "data_types": [
-   "fusion"
-  ],
-  "complete_case": false,
-  "source": "baseline",
-  "score": 0.709511,
-  "score_ci": [
-   0.635618,
-   0.785385
-  ],
-  "n": 154,
-  "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.146869,
-  "margin_ci": [
-   0.029613,
-   0.28029
+   0.154243,
+   0.33696
   ]
  },
  {
@@ -2332,18 +2277,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.695168,
+  "score": 0.716352,
   "score_ci": [
-   0.639696,
-   0.745151
+   0.668095,
+   0.765373
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": 0.135627,
+  "n": 422,
+  "reference": "RNA library",
+  "reference_score": 0.627014,
+  "margin": 0.089338,
   "margin_ci": [
-   0.049367,
-   0.218332
+   0.01395,
+   0.170044
   ]
  },
  {
@@ -2361,24 +2306,24 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.67479,
+  "score": 0.704936,
   "score_ci": [
-   0.621687,
-   0.72752
+   0.657021,
+   0.754195
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": 0.115249,
+  "n": 422,
+  "reference": "RNA library",
+  "reference_score": 0.627014,
+  "margin": 0.077922,
   "margin_ci": [
-   0.031744,
-   0.196416
+   0.007318,
+   0.150755
   ]
  },
  {
-  "id": "tabpfn-fusion",
+  "id": "logreg-fusion",
   "task": "T2_neuroblastoma",
-  "method": "TabPFN",
+  "method": "Logistic regression",
   "authors": "PedOmicsBench authors",
   "description": "Baseline from the paper.",
   "code_url": "",
@@ -2388,18 +2333,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.658019,
+  "score": 0.69838,
   "score_ci": [
-   0.587536,
-   0.732986
+   0.62835,
+   0.770633
   ],
-  "n": 154,
+  "n": 281,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": 0.095378,
+  "reference_score": 0.625238,
+  "margin": 0.073141,
   "margin_ci": [
-   -0.01301,
-   0.221137
+   -0.028641,
+   0.191355
   ]
  },
  {
@@ -2417,18 +2362,72 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.641906,
+  "score": 0.651784,
   "score_ci": [
-   0.592871,
-   0.690963
+   0.604564,
+   0.698672
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": 0.082365,
+  "n": 422,
+  "reference": "RNA library",
+  "reference_score": 0.627014,
+  "margin": 0.02477,
   "margin_ci": [
-   -0.001788,
-   0.164153
+   -0.047153,
+   0.097492
+  ]
+ },
+ {
+  "id": "tabpfn-fusion",
+  "task": "T2_neuroblastoma",
+  "method": "TabPFN",
+  "authors": "PedOmicsBench authors",
+  "description": "Baseline from the paper.",
+  "code_url": "",
+  "external_data": "None",
+  "data_types": [
+   "fusion"
+  ],
+  "complete_case": false,
+  "source": "baseline",
+  "score": 0.649503,
+  "score_ci": [
+   0.583385,
+   0.716993
+  ],
+  "n": 281,
+  "reference": "RNA library",
+  "reference_score": 0.625238,
+  "margin": 0.024265,
+  "margin_ci": [
+   -0.082296,
+   0.140771
+  ]
+ },
+ {
+  "id": "rf-snv",
+  "task": "T2_neuroblastoma",
+  "method": "Random forest",
+  "authors": "PedOmicsBench authors",
+  "description": "Baseline from the paper.",
+  "code_url": "",
+  "external_data": "None",
+  "data_types": [
+   "snv"
+  ],
+  "complete_case": false,
+  "source": "baseline",
+  "score": 0.509522,
+  "score_ci": [
+   0.489437,
+   0.533059
+  ],
+  "n": 373,
+  "reference": "RNA library",
+  "reference_score": 0.646626,
+  "margin": -0.137104,
+  "margin_ci": [
+   -0.189657,
+   -0.084024
   ]
  },
  {
@@ -2446,18 +2445,46 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.504295,
+  "score": 0.507762,
   "score_ci": [
-   0.498078,
-   0.510854
+   0.501234,
+   0.516135
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": -0.055246,
+  "n": 422,
+  "reference": "RNA library",
+  "reference_score": 0.627014,
+  "margin": -0.119252,
   "margin_ci": [
-   -0.117623,
-   0.007267
+   -0.162859,
+   -0.07209
+  ]
+ },
+ {
+  "id": "mogonet-rna+snv",
+  "task": "T2_neuroblastoma",
+  "method": "MOGONET (own implementation)",
+  "authors": "PedOmicsBench authors",
+  "description": "Baseline from the paper.",
+  "code_url": "",
+  "external_data": "None",
+  "data_types": [
+   "rna",
+   "snv"
+  ],
+  "complete_case": true,
+  "source": "baseline",
+  "score": 0.504432,
+  "score_ci": [
+   0.484965,
+   0.528369
+  ],
+  "n": 233,
+  "reference": "RNA library",
+  "reference_score": 0.637875,
+  "margin": -0.133443,
+  "margin_ci": [
+   -0.222476,
+   -0.04202
   ]
  },
  {
@@ -2478,13 +2505,13 @@
    0.5,
    0.5
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": -0.059541,
+  "n": 373,
+  "reference": "RNA library",
+  "reference_score": 0.646626,
+  "margin": -0.146626,
   "margin_ci": [
-   -0.120235,
-   -0.000304
+   -0.19663,
+   -0.091109
   ]
  },
  {
@@ -2503,15 +2530,15 @@
   "score": 0.5,
   "score_ci": [
    0.5,
-   0.533333
+   0.5
   ],
-  "n": 154,
+  "n": 281,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": -0.062641,
+  "reference_score": 0.625238,
+  "margin": -0.125238,
   "margin_ci": [
-   -0.145467,
-   0.037052
+   -0.199236,
+   -0.043486
   ]
  },
  {
@@ -2530,42 +2557,15 @@
   "score": 0.5,
   "score_ci": [
    0.5,
-   0.533333
+   0.5
   ],
-  "n": 154,
+  "n": 281,
   "reference": "RNA library",
-  "reference_score": 0.562641,
-  "margin": -0.062641,
+  "reference_score": 0.625238,
+  "margin": -0.125238,
   "margin_ci": [
-   -0.145467,
-   0.037052
-  ]
- },
- {
-  "id": "rf-snv",
-  "task": "T2_neuroblastoma",
-  "method": "Random forest",
-  "authors": "PedOmicsBench authors",
-  "description": "Baseline from the paper.",
-  "code_url": "",
-  "external_data": "None",
-  "data_types": [
-   "snv"
-  ],
-  "complete_case": false,
-  "source": "baseline",
-  "score": 0.498693,
-  "score_ci": [
-   0.485259,
-   0.514293
-  ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": -0.060849,
-  "margin_ci": [
-   -0.121289,
-   -0.001446
+   -0.199236,
+   -0.043486
   ]
  },
  {
@@ -2581,18 +2581,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.497321,
+  "score": 0.49974,
   "score_ci": [
-   0.492055,
-   0.503333
+   0.49555,
+   0.50518
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": -0.06222,
+  "n": 373,
+  "reference": "RNA library",
+  "reference_score": 0.646626,
+  "margin": -0.146885,
   "margin_ci": [
-   -0.124173,
-   -0.001014
+   -0.197728,
+   -0.091044
   ]
  },
  {
@@ -2608,18 +2608,18 @@
   ],
   "complete_case": false,
   "source": "baseline",
-  "score": 0.476581,
+  "score": 0.487649,
   "score_ci": [
-   0.449421,
-   0.507589
+   0.465842,
+   0.511429
   ],
-  "n": 294,
-  "reference": "Cohort",
-  "reference_score": 0.559541,
-  "margin": -0.08296,
+  "n": 373,
+  "reference": "RNA library",
+  "reference_score": 0.646626,
+  "margin": -0.158977,
   "margin_ci": [
-   -0.14689,
-   -0.017176
+   -0.21232,
+   -0.104707
   ]
  },
  {
